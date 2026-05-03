@@ -1,0 +1,6 @@
+*.mp4
+runs/
+dataset_for_yolo/
+data/
+*.odp
+*.docx
