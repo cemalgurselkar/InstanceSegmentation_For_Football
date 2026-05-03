@@ -7,15 +7,15 @@ This project performs real-time instance segmentation, player tracking, team cla
 ## Project Structure
 
 ```
-examples/soccer/
-├── data/
-│   ├── best.pt                      # Custom trained YOLOv8m-seg model
-│   ├── football-pitch-detection.pt  # Pitch keypoint detection model
-│   └── football-ball-detection.pt   # Ball detection model
-├── main.py                          # Main entry point
-├── heatmap_tracker.py               # Player position heatmap
-├── distance_tracker.py              # Player running distance tracker
-├── formation_detector.py            # Team formation detector (4-3-3 etc.)
+src/
+├── notebooks/
+│   ├── train_ball_detector.ipynb
+│   ├── train_pitch_keypoint_detector.ipynb
+│   └── yolov8-seg_train.ipynb 
+├── main.py   
+├── heatmap_tracker.py         
+├── distance_tracker.py              
+├── formation_detector.py         
 └── requirements.txt
 ```
 
@@ -55,7 +55,6 @@ Place model files in `examples/soccer/data/`:
 ## Usage
 
 ```bash
-cd examples/soccer
 
 python main.py \
   --source_video_path data/match.mp4 \
